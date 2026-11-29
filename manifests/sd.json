@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "siaptka-manifest-v2",
+  "educationLevel": "sd",
+  "releaseVersion": 1,
+  "updatedAt": "2026-11-29T09:21:40.195Z",
+  "totalPacks": 5,
+  "totalQuestions": 24,
+  "packs": [
+    {
+      "subjectId": "ppkn",
+      "tier": "core",
+      "shardIndex": 1,
+      "version": 1,
+      "fileName": "ppkn_core_v1.json.gz",
+      "downloadUrl": "packs/sd/ppkn_core_v1.json.gz",
+      "driveFileId": "1t1Uk-gJutBwyMcb28gy9YPsnykCLeEwv",
+      "checksumSha256": "45067fa08d6e39764bbab195680409dbcb9d58301565be988fc115aa29241923",
+      "sizeBytes": 1755,
+      "rawBytes": 4916,
+      "questionCount": 5,
+      "difficultyBreakdown": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      },
+      "autoUpdateEnabled": true
+    },
+    {
+      "subjectId": "matematika",
+      "tier": "core",
+      "shardIndex": 1,
+      "version": 1,
+      "fileName": "matematika_core_v1.json.gz",
+      "downloadUrl": "packs/sd/matematika_core_v1.json.gz",
+      "driveFileId": "1dQ3r4FUn_V5U5ElyWKLC_lI9DS04VBM0",
+      "checksumSha256": "2df63fa3c1730bbbb3a9b7bc669e6e773a73b7c1384cfb69053309819a91b405",
+      "sizeBytes": 1308,
+      "rawBytes": 3915,
+      "questionCount": 5,
+      "difficultyBreakdown": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      },
+      "autoUpdateEnabled": true
+    },
+    {
+      "subjectId": "ipas",
+      "tier": "core",
+      "shardIndex": 1,
+      "version": 1,
+      "fileName": "ipas_core_v1.json.gz",
+      "downloadUrl": "packs/sd/ipas_core_v1.json.gz",
+      "driveFileId": "15g9VzhyAv6nFaTjjcoWCNJ2FU9RdQ2-H",
+      "checksumSha256": "49860db5e65a3acdeb49507b81ddb78963bc3a392e648663e98230213dcc525b",
+      "sizeBytes": 1859,
+      "rawBytes": 5176,
+      "questionCount": 5,
+      "difficultyBreakdown": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      },
+      "autoUpdateEnabled": true
+    },
+    {
+      "subjectId": "bahasa_inggris",
+      "tier": "core",
+      "shardIndex": 1,
+      "version": 1,
+      "fileName": "bahasa_inggris_core_v1.json.gz",
+      "downloadUrl": "packs/sd/bahasa_inggris_core_v1.json.gz",
+      "driveFileId": "1ElReERC1rBoYf2jt2x7WD6LKoK4mOcbB",
+      "checksumSha256": "91fc5113b053e53334025a3bed0dc978b3d92dab906beecb6b77d07ce3260c45",
+      "sizeBytes": 1524,
+      "rawBytes": 4149,
+      "questionCount": 5,
+      "difficultyBreakdown": {
+        "easy": 2,
+        "medium": 3,
+        "hard": 0
+      },
+      "autoUpdateEnabled": true
+    },
+    {
+      "subjectId": "bahasa_indonesia",
+      "tier": "core",
+      "shardIndex": 1,
+      "version": 1,
+      "fileName": "bahasa_indonesia_core_v1.json.gz",
+      "downloadUrl": "packs/sd/bahasa_indonesia_core_v1.json.gz",
+      "driveFileId": "1zw0ocX2_W_HlmHzFazlZ5PwpDvQi56EV",
+      "checksumSha256": "5b85c9ff14f6e8419846e96fab3d057de17cda929fba1e030fa87f5f2415fc40",
+      "sizeBytes": 1669,
+      "rawBytes": 4478,
+      "questionCount": 4,
+      "difficultyBreakdown": {
+        "easy": 2,
+        "medium": 1,
+        "hard": 1
+      },
+      "autoUpdateEnabled": true
+    }
+  ]
+}

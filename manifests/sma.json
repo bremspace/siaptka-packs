@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "siaptka-manifest-v2",
+  "educationLevel": "sma",
+  "releaseVersion": 1,
+  "updatedAt": "2026-11-29T09:21:40.195Z",
+  "totalPacks": 5,
+  "totalQuestions": 25,
+  "packs": [
+    {
+      "subjectId": "sma_fisika",
+      "tier": "core",
+      "shardIndex": 1,
+      "version": 1,
+      "fileName": "sma_fisika_core_v1.json.gz",
+      "downloadUrl": "packs/sma/sma_fisika_core_v1.json.gz",
+      "driveFileId": "1FGpwqUCMHAWJMgf12qX0JPbZMJEoBAeq",
+      "checksumSha256": "a1b368ad649f9384b75d3b75511f7cf1ef5a550dff20d46350f726007a7921ae",
+      "sizeBytes": 1853,
+      "rawBytes": 5018,
+      "questionCount": 5,
+      "difficultyBreakdown": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      },
+      "autoUpdateEnabled": true
+    },
+    {
+      "subjectId": "sma_ekonomi",
+      "tier": "core",
+      "shardIndex": 1,
+      "version": 1,
+      "fileName": "sma_ekonomi_core_v1.json.gz",
+      "downloadUrl": "packs/sma/sma_ekonomi_core_v1.json.gz",
+      "driveFileId": "19t0xjQkxHpypujva8UEs6WLQwXhKIzi0",
+      "checksumSha256": "4cdc28ddc6934e8532ce28caf0f7e60414467f359220c5f487cc75f10083c15f",
+      "sizeBytes": 2006,
+      "rawBytes": 5490,
+      "questionCount": 5,
+      "difficultyBreakdown": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      },
+      "autoUpdateEnabled": true
+    },
+    {
+      "subjectId": "sma_biologi",
+      "tier": "core",
+      "shardIndex": 1,
+      "version": 1,
+      "fileName": "sma_biologi_core_v1.json.gz",
+      "downloadUrl": "packs/sma/sma_biologi_core_v1.json.gz",
+      "driveFileId": "1X-NbWABnx5tkX4MxDKLf5tsyIOBWAJt_",
+      "checksumSha256": "80b6962be02be69fa2976c4b728b4b58b84b4982cdc00033768614b93368687d",
+      "sizeBytes": 2094,
+      "rawBytes": 5554,
+      "questionCount": 5,
+      "difficultyBreakdown": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      },
+      "autoUpdateEnabled": true
+    },
+    {
+      "subjectId": "sma_bing",
+      "tier": "core",
+      "shardIndex": 1,
+      "version": 1,
+      "fileName": "sma_bing_core_v1.json.gz",
+      "downloadUrl": "packs/sma/sma_bing_core_v1.json.gz",
+      "driveFileId": "19_dw_G78embdv6fZAA_EeZiAO_70c-tz",
+      "checksumSha256": "6dcc1c07dd928b9df194a5b3da8b0d3d5c7aceac38418dbce3b89c12c60377a9",
+      "sizeBytes": 1960,
+      "rawBytes": 5240,
+      "questionCount": 5,
+      "difficultyBreakdown": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      },
+      "autoUpdateEnabled": true
+    },
+    {
+      "subjectId": "sma_bindo",
+      "tier": "core",
+      "shardIndex": 1,
+      "version": 1,
+      "fileName": "sma_bindo_core_v1.json.gz",
+      "downloadUrl": "packs/sma/sma_bindo_core_v1.json.gz",
+      "driveFileId": "1V_gzD-kQi-X5PYMYTzsx58iezybuDEKy",
+      "checksumSha256": "d32417dfec2818e128ea76df3fdcf7e5201bd5744bc448b183176db856ecea81",
+      "sizeBytes": 2109,
+      "rawBytes": 6309,
+      "questionCount": 5,
+      "difficultyBreakdown": {
+        "easy": 2,
+        "medium": 2,
+        "hard": 1
+      },
+      "autoUpdateEnabled": true
+    }
+  ]
+}
