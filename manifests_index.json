@@ -1,7 +1,7 @@
 {
   "schemaVersion": "siaptka-index-v2",
-  "releaseVersion": 1,
-  "updatedAt": "2026-11-29T09:21:40.195Z",
+  "releaseVersion": 2,
+  "updatedAt": "2026-11-29T09:26:33.113Z",
   "mirrors": {
     "primaryHf": "hf://bremspace/siaptka-banksoal",
     "backupGitHub": "gh://bremspace/siaptka-packs",
@@ -11,23 +11,23 @@
     "sd": {
       "manifestUrl": "manifests/sd.json",
       "driveFileId": "1x_W1iP8nu_rOzt85QD9OL9vZzq3dxJ-R",
-      "checksumSha256": "898a13a9c00642d3ea680592934847483f4caa369175e13c9b418dbf05d57be6",
+      "checksumSha256": "8cd5d7061d092a0bd7df624ea24b732a80f0ee3a3d02be198663f13c8b06e4d5",
       "totalPacks": 5,
       "totalQuestions": 24
     },
     "smp": {
       "manifestUrl": "manifests/smp.json",
       "driveFileId": "1_mMnWvymPCL6cD5fQ5p8QobKtZzvBuqJ",
-      "checksumSha256": "9fc33cb9e604ff4258e8496647117d9955829f6fe8a1fbf59664647d3be61985",
+      "checksumSha256": "4000bfbbc5d99d9e80d3314b9ba34a828b267a20627eaaa292cae032fea857d8",
       "totalPacks": 0,
       "totalQuestions": 0
     },
     "sma": {
       "manifestUrl": "manifests/sma.json",
       "driveFileId": "1XW5_IhKQbJWoSDpJVocDuegYkgDX_3Hq",
-      "checksumSha256": "ddc2f395f892f4dc3dc8c7cd611b49d94b8e2332976b3c8b985dc4181539adaa",
-      "totalPacks": 5,
-      "totalQuestions": 25
+      "checksumSha256": "d5b06384b6f604d0ccc5da9ff16fad6614ecda4270a0bf793238accfc13655e5",
+      "totalPacks": 8,
+      "totalQuestions": 40
     }
   }
 }
