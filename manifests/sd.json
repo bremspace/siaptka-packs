@@ -1,105 +1,24 @@
 {
-  "schemaVersion": "siaptka-manifest-v2",
   "educationLevel": "sd",
-  "releaseVersion": 4,
-  "updatedAt": "2026-11-29T09:50:22.286Z",
-  "totalPacks": 5,
-  "totalQuestions": 43,
-  "packs": [
+  "generatedAt": "2026-12-12T13:57:29.811Z",
+  "manifests": [
     {
+      "packId": "pack_sd_matematika_core",
+      "title": "Paket Inti Matematika SD",
       "subjectId": "matematika",
-      "tier": "core",
-      "shardIndex": 1,
-      "version": 4,
-      "fileName": "matematika_core_v4.json.gz",
-      "downloadUrl": "packs/sd/matematika_core_v4.json.gz",
-      "driveFileId": "",
-      "checksumSha256": "c605ddf00ad284e420f85e7d5169fec813b822a3ca6c3ba064c3cad4607d4dc4",
-      "sizeBytes": 2241,
-      "rawBytes": 8023,
-      "questionCount": 10,
-      "difficultyBreakdown": {
-        "easy": 4,
-        "medium": 4,
-        "hard": 2
-      },
-      "autoUpdateEnabled": true
-    },
-    {
-      "subjectId": "ipas",
-      "tier": "core",
-      "shardIndex": 1,
-      "version": 4,
-      "fileName": "ipas_core_v4.json.gz",
-      "downloadUrl": "packs/sd/ipas_core_v4.json.gz",
-      "driveFileId": "",
-      "checksumSha256": "451f143440e014b84d8a29d2fd496230665806c7ddc6882f72f507a65c46eb2b",
-      "sizeBytes": 3072,
-      "rawBytes": 9710,
-      "questionCount": 10,
-      "difficultyBreakdown": {
-        "easy": 4,
-        "medium": 4,
-        "hard": 2
-      },
-      "autoUpdateEnabled": true
-    },
-    {
-      "subjectId": "bahasa_inggris",
-      "tier": "core",
-      "shardIndex": 1,
-      "version": 4,
-      "fileName": "bahasa_inggris_core_v4.json.gz",
-      "downloadUrl": "packs/sd/bahasa_inggris_core_v4.json.gz",
-      "driveFileId": "",
-      "checksumSha256": "bbea86a6aecb1a462fadc2ab4904223ca167d8bcd178e3685e3c299ee39136de",
-      "sizeBytes": 2574,
-      "rawBytes": 8158,
-      "questionCount": 10,
-      "difficultyBreakdown": {
-        "easy": 6,
-        "medium": 3,
-        "hard": 1
-      },
-      "autoUpdateEnabled": true
-    },
-    {
-      "subjectId": "bahasa_indonesia",
-      "tier": "core",
-      "shardIndex": 1,
-      "version": 4,
-      "fileName": "bahasa_indonesia_core_v4.json.gz",
-      "downloadUrl": "packs/sd/bahasa_indonesia_core_v4.json.gz",
-      "driveFileId": "",
-      "checksumSha256": "8d6c5133e539107d686b65ef75cf63d42038d6dde8d3c60d3fbccaedb6a7b9d7",
-      "sizeBytes": 2477,
-      "rawBytes": 7778,
-      "questionCount": 8,
-      "difficultyBreakdown": {
-        "easy": 3,
-        "medium": 3,
-        "hard": 2
-      },
-      "autoUpdateEnabled": true
-    },
-    {
-      "subjectId": "ppkn",
-      "tier": "core",
-      "shardIndex": 1,
-      "version": 4,
-      "fileName": "ppkn_core_v4.json.gz",
-      "downloadUrl": "packs/sd/ppkn_core_v4.json.gz",
-      "driveFileId": "",
-      "checksumSha256": "d7344fe8d916ede22827f49b92fb2e2dde8ee2dc72fedeb168b365bf84a3d21c",
-      "sizeBytes": 1757,
-      "rawBytes": 4916,
-      "questionCount": 5,
-      "difficultyBreakdown": {
-        "easy": 2,
-        "medium": 2,
-        "hard": 1
-      },
-      "autoUpdateEnabled": true
+      "version": 1,
+      "questionCount": 503,
+      "educationLevel": "sd",
+      "track": "wajib",
+      "autoUpdateEnabled": true,
+      "checksumSha256": "e33c78b4f1b529ccad5007f6f708917ffacb510d062db49ccb766b07cda7f63c",
+      "sizeBytes": 26314,
+      "downloadUrl": "packs/sd/pack_sd_matematika_core.json.gz",
+      "mirrors": [
+        "https://huggingface.co/datasets/bremspace/siaptka-banksoal/resolve/main/packs/sd/pack_sd_matematika_core.json.gz",
+        "https://cdn.jsdelivr.net/gh/bremspace/siaptka-packs@main/packs/sd/pack_sd_matematika_core.json.gz",
+        "gdrive://1SiapTKABankSoalFolder/pack_sd_matematika_core.json.gz"
+      ]
     }
   ]
 }
