@@ -1,7 +1,25 @@
 {
   "educationLevel": "sd",
-  "generatedAt": "2026-12-12T13:57:29.811Z",
+  "generatedAt": "2026-12-12T13:58:23.074Z",
   "manifests": [
+    {
+      "packId": "pack_sd_bahasa_indonesia_core",
+      "title": "Paket Inti Bahasa Indonesia SD",
+      "subjectId": "bahasa_indonesia",
+      "version": 1,
+      "questionCount": 500,
+      "educationLevel": "sd",
+      "track": "wajib",
+      "autoUpdateEnabled": true,
+      "checksumSha256": "5e792df8b62e8861c189e6d555457cbd1d7b25ef66d42d9fd822f6e007a3241c",
+      "sizeBytes": 26961,
+      "downloadUrl": "packs/sd/pack_sd_bahasa_indonesia_core.json.gz",
+      "mirrors": [
+        "https://huggingface.co/datasets/bremspace/siaptka-banksoal/resolve/main/packs/sd/pack_sd_bahasa_indonesia_core.json.gz",
+        "https://cdn.jsdelivr.net/gh/bremspace/siaptka-packs@main/packs/sd/pack_sd_bahasa_indonesia_core.json.gz",
+        "gdrive://1SiapTKABankSoalFolder/pack_sd_bahasa_indonesia_core.json.gz"
+      ]
+    },
     {
       "packId": "pack_sd_matematika_core",
       "title": "Paket Inti Matematika SD",
