@@ -1,23 +1,23 @@
 {
   "educationLevel": "sd",
-  "generatedAt": "2026-12-12T13:58:46.791Z",
+  "generatedAt": "2026-12-12T13:59:06.784Z",
   "manifests": [
     {
-      "packId": "pack_sd_ipas_core",
-      "title": "Paket Inti IPAS SD",
-      "subjectId": "ipas",
+      "packId": "pack_sd_bahasa_inggris_core",
+      "title": "Paket Inti Bahasa Inggris SD",
+      "subjectId": "bahasa_inggris",
       "version": 1,
-      "questionCount": 501,
+      "questionCount": 500,
       "educationLevel": "sd",
       "track": "wajib",
       "autoUpdateEnabled": true,
-      "checksumSha256": "7199e63f47a9101cada418535c9029d85790984a1cf7aa09b0bf2cb16b1281d3",
-      "sizeBytes": 35328,
-      "downloadUrl": "packs/sd/pack_sd_ipas_core.json.gz",
+      "checksumSha256": "619d373334d2089230f898ef9874e8c87ccbb935c8027c5d9dfca1fd38a4bb6a",
+      "sizeBytes": 22867,
+      "downloadUrl": "packs/sd/pack_sd_bahasa_inggris_core.json.gz",
       "mirrors": [
-        "https://huggingface.co/datasets/bremspace/siaptka-banksoal/resolve/main/packs/sd/pack_sd_ipas_core.json.gz",
-        "https://cdn.jsdelivr.net/gh/bremspace/siaptka-packs@main/packs/sd/pack_sd_ipas_core.json.gz",
-        "gdrive://1SiapTKABankSoalFolder/pack_sd_ipas_core.json.gz"
+        "https://huggingface.co/datasets/bremspace/siaptka-banksoal/resolve/main/packs/sd/pack_sd_bahasa_inggris_core.json.gz",
+        "https://cdn.jsdelivr.net/gh/bremspace/siaptka-packs@main/packs/sd/pack_sd_bahasa_inggris_core.json.gz",
+        "gdrive://1SiapTKABankSoalFolder/pack_sd_bahasa_inggris_core.json.gz"
       ]
     },
     {
@@ -54,6 +54,24 @@
         "https://huggingface.co/datasets/bremspace/siaptka-banksoal/resolve/main/packs/sd/pack_sd_bahasa_indonesia_core.json.gz",
         "https://cdn.jsdelivr.net/gh/bremspace/siaptka-packs@main/packs/sd/pack_sd_bahasa_indonesia_core.json.gz",
         "gdrive://1SiapTKABankSoalFolder/pack_sd_bahasa_indonesia_core.json.gz"
+      ]
+    },
+    {
+      "packId": "pack_sd_ipas_core",
+      "title": "Paket Inti IPAS SD",
+      "subjectId": "ipas",
+      "version": 1,
+      "questionCount": 501,
+      "educationLevel": "sd",
+      "track": "wajib",
+      "autoUpdateEnabled": true,
+      "checksumSha256": "7199e63f47a9101cada418535c9029d85790984a1cf7aa09b0bf2cb16b1281d3",
+      "sizeBytes": 35328,
+      "downloadUrl": "packs/sd/pack_sd_ipas_core.json.gz",
+      "mirrors": [
+        "https://huggingface.co/datasets/bremspace/siaptka-banksoal/resolve/main/packs/sd/pack_sd_ipas_core.json.gz",
+        "https://cdn.jsdelivr.net/gh/bremspace/siaptka-packs@main/packs/sd/pack_sd_ipas_core.json.gz",
+        "gdrive://1SiapTKABankSoalFolder/pack_sd_ipas_core.json.gz"
       ]
     }
   ]
